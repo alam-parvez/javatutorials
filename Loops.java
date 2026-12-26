@@ -18,7 +18,7 @@ public class Loops {
         // System.out.println("Apna College");
         // }
 
-    }
+    }  
     // for(int i=0; i < 11 ; i++ )
     // {
     // System.out.println(i);
