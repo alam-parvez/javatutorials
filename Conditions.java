@@ -6,14 +6,15 @@ public class Conditions {
         Scanner sc = new Scanner(System.in);
         int button = sc.nextInt();
 
-        if (button == 1)
-            System.out.println("Hello");
-        else if (button == 2) {
-            System.out.println("Namaste");
-        } else if (button == 3) {
-            System.out.println("Benjoure");
-        } else {
-            System.out.println("Invalid Value");
-        }
+        // if (button == 1)
+        //     System.out.println("Hello");
+        // else if (button == 2) {
+        //     System.out.println("Namaste");
+        // } else if (button == 3) {
+        //     System.out.println("Benjoure");
+        // } else {
+        //     System.out.println("Invalid Value");
+        // }
     }
+    
 }
